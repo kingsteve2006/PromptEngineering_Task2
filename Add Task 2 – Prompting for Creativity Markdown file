@@ -1,0 +1,55 @@
+# Task 2: Prompting for Creativity (Prompt Engineering Exercise)
+
+**Objective:**  
+Explore how prompt structure, tone, and examples influence creative outputs. Use few-shot prompting to guide the model's style or persona, and compare results for tone, creativity, and detail.
+
+---
+
+## Creative Task Chosen
+Generate **3 innovative AI startup ideas** in the healthcare sector.
+
+---
+
+## Prompt Variants
+
+| Variant | Prompt | Notes |
+|---------|--------|-------|
+| 1 (Vague) | “Give me startup ideas.” | Very broad, no guidance. |
+| 2 (Specific & Tone) | “Give me 3 innovative AI startup ideas for the healthcare sector, using a professional and visionary tone.” | Adds sector, number, tone. |
+| 3 (Few-shot Example) | “Here are two startup ideas: 1) AI-powered fitness coach that personalizes workouts using real-time data. 2) AI mental health chatbot that provides daily mindfulness exercises. Now, generate 3 more innovative AI startup ideas in healthcare with a visionary tone.” | Few-shot prompt with examples to guide creativity. |
+
+---
+
+## Outputs
+
+**Variant 1 (Vague):**  
+- AI generated random ideas like “AI app for education”, “AI tool for business”, minimal detail.  
+
+**Variant 2 (Specific & Tone):**  
+1. AI-assisted remote patient monitoring platform for chronic diseases  
+2. AI-driven diagnostic imaging tool for faster medical scans  
+3. Predictive AI platform for hospital resource management  
+
+**Variant 3 (Few-shot Example):**  
+1. AI-enabled personalized nutrition planner for patients with dietary restrictions  
+2. AI-powered early warning system for predicting heart attacks  
+3. Virtual AI health companion providing personalized exercise and mental health tips daily  
+
+---
+
+## Comparison
+
+| Variant | Tone | Creativity | Detail | Notes |
+|---------|------|------------|--------|-------|
+| 1 | Generic | Low | Minimal | Vague prompt → low guidance, random output |
+| 2 | Professional, visionary | Medium | Moderate | Adding audience & tone improved relevance |
+| 3 | Professional, visionary | High | High | Few-shot example guided AI style → richer output |
+
+---
+
+## Key Learnings
+
+1. Structure & Specificity: Clear instructions yield relevant and focused creative outputs.  
+2. Tone & Persona: Specifying tone/persona affects the style of AI responses.  
+3. Few-shot Prompting: Providing examples strongly guides creativity, style, and detail.  
+4. Iterative Testing: Trying multiple prompt variants helps optimize creative results.
